@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+[![Stepik](https://img.shields.io/badge/Stepik-Profile-2ea44f)](https://stepik.org/users/1003469140/profile)
+
+
 <!--
 **sergey-pavlov-it/sergey-pavlov-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
