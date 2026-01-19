@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sergey-pavlov-it&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+
 [![Stepik](https://img.shields.io/badge/Stepik-Profile-2ea44f)](https://stepik.org/users/1003469140/profile)
 
 
